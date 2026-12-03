@@ -346,6 +346,6 @@ modules:
           - patches/sdk/external/liboqs/Export-OQS_KEM_hqc_128-and-256_length.patch
           - patches/sdk/external/libyuv/FindTurboJpeg-and-CMake-integration.patch
           - patches/sdk/external/xerces-c/Fix-C++-minimum-level.patch
-          - patches/sdk/postquantumcryptoengine/adapt-to-renamed-functions-and-new-key-length-in-0.16.0.patch
+          - patches/sdk/postquantumcryptoengine/adapt-to-renamed-functions-and-new-key-length-in-0.17.0.patch
       - type: file
         path: org.linphone.linphone.metainfo.xml

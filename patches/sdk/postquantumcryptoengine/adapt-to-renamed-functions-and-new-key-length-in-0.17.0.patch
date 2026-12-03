@@ -121,7 +121,7 @@ index 19645675e7..060b57eab9 100644
  public:
 -	constexpr static size_t kSkSize = 2305;
 -	constexpr static size_t kPkSize = 2249;
-+	constexpr static size_t kSkSize = 2321;
++	constexpr static size_t kSkSize = 32;
 +	constexpr static size_t kPkSize = 2241;
  	constexpr static size_t kCtSize = 4433;
 -	constexpr static size_t kSsSize = 64;
@@ -135,7 +135,7 @@ index 19645675e7..060b57eab9 100644
  public:
 -	constexpr static size_t kSkSize = 4586;
 -	constexpr static size_t kPkSize = 4522;
-+	constexpr static size_t kSkSize = 4602;
++	constexpr static size_t kSkSize = 32;
 +	constexpr static size_t kPkSize = 4514;
  	constexpr static size_t kCtSize = 8978;
 -	constexpr static size_t kSsSize = 64;
@@ -149,7 +149,7 @@ index 19645675e7..060b57eab9 100644
  public:
 -	constexpr static size_t kSkSize = 7317;
 -	constexpr static size_t kPkSize = 7245;
-+	constexpr static size_t kSkSize = 7333;
++	constexpr static size_t kSkSize = 32;
 +	constexpr static size_t kPkSize = 7237;
  	constexpr static size_t kCtSize = 14421;
 -	constexpr static size_t kSsSize = 64;
