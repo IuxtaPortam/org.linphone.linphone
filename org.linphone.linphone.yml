@@ -287,8 +287,8 @@ modules:
           url-template: https://github.com/open-source-parsers/jsoncpp/archive/refs/tags/$version.tar.gz
       - type: archive
         dest: external/linphone-sdk/external/liboqs
-        url: https://github.com/open-quantum-safe/liboqs/archive/refs/tags/0.16.0.tar.gz
-        sha512: 492cefb8773f5736a11984c951dbbffde555a16d0599d417fdb008627d2ff0efd5742294be7e4936ad6836b5c7dc3c32e2f4537bf1e8dd4deb5ac5f4be87a974
+        url: https://github.com/open-quantum-safe/liboqs/archive/refs/tags/0.17.0.tar.gz
+        sha512: 7ee10fc206d780b53d667ba65a5b1f153ced43e2811364054691793d950111815a1c1562f9f82d41d8b62f0ed0902be240fc94fdb216b230669bdfc221d7d5b9
         x-checker-data:
           type: anitya
           project-id: 364436
