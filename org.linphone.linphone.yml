@@ -208,8 +208,8 @@ modules:
       - desktop-file-edit --set-key="Icon" --set-value="${FLATPAK_ID}" ${FLATPAK_DEST}/share/applications/linphone.desktop
     sources:
       - type: archive
-        url: https://github.com/BelledonneCommunications/linphone-desktop/archive/refs/tags/6.2.5.tar.gz
-        sha512: 9a518213e07381461614ed4b8805bfe88f2c417da9a0d335a9e6d44e5f67d1f3b087f913c112c1d9e3a7dad1a6f1497df9282bc5f9c0cbc4a2efa7a6d8001963
+        url: https://github.com/BelledonneCommunications/linphone-desktop/archive/refs/tags/6.2.6.tar.gz
+        sha512: af4491d6872388060125cdcb5c9fea3b71696710263ee636b31ff3b83172883d404ac9ec91c51720c94d41719813ac33fb8f55d8bb9702c037781af7027a9980
         x-checker-data:
           type: anitya
           project-id: 1823
