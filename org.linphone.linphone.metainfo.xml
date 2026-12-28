@@ -68,7 +68,30 @@
     <category>Telephony</category>
   </categories>
   <releases>
-    <release version="6.2.5" date="2026-10-24">
+    <release version="6.2.6" date="2026-12-22">
+      <description>
+        <p>Added</p>
+        <ul>
+          <li>Speaker/microphone volume vu-meters in call, with the related setting</li>
+          <li>System-wide shortcuts to answer (Ctrl+Shift+A) or decline (Ctrl+Shift+D) incoming calls</li>
+	  <li>Progress indicator on files while they are auto-downloading</li>
+        </ul>
+        <p>Fixed</p>
+        <ul>
+          <li>Save account outbound proxy uri to SDK when value changes</li>
+	  <li>Incoming images not displaying after auto-download (race condition)</li>
+          <li>Accessibility:</li>
+          <li>* screen reader issues</li>
+          <li>Hide false error popup when starting a call while the account is registering</li>
+        </ul>
+        <p>Changed</p>
+        <ul>
+          <li>Translations update</li>
+          <li>SDK version is now 5.5.50</li>
+        </ul>
+      </description>
+    </release>
+    <release version="6.2.5" date="2026-11-24">
       <description>
         <p>Added</p>
         <ul>
